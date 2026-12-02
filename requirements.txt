@@ -1,3 +1,5 @@
 fastapi[standart]
 sqlalchemy
 pytest
+uvicorn[standart]
+httpx
